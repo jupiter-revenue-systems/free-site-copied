@@ -174,7 +174,7 @@ You can't stop a copy. You can make sure the copy tells on itself, and that you 
 
 **Do it yourself.** Your site is protected, so now make it sell. Page Teardown gives you your top 5 changes. It's free at https://ekaistone.com/training
 
-**With me.** On a $750 Strategy Call we spend 60 minutes on your offers and your page, and what to fix first. https://ekaistone.com/strategy-session
+**With me.** On a $750 Strategy Session we spend 60 minutes on your offers and your page, and what to fix first. https://ekaistone.com/strategy-session
 
 **Done for you.** A Low-Ticket Product Build gives you the offer, page, checkout and portal, built for you. From $4,999. It starts with the $150 Discovery Call. https://ekaistone.com/discovery-call
 
